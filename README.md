@@ -64,6 +64,7 @@ Sou movido por construir coisas que funcionam de verdade: do banco de dados à i
 | **[portal](https://github.com/LowM1nt/portal)** | Portal self-hosted para times de dev (Releasy) — painel web, API e banco, com Docker e CI; recentes: cabeçalhos de segurança anti-XSS, e-mail via Resend + GitHub OAuth, revisões arquivadas com desfazer e visões de deploys Mês/Lista | React + TypeScript · ASP.NET Core · PostgreSQL · Docker |
 | **[proximo](https://proximo-3gn.pages.dev)** | Plataforma de agendamento whitelabel no ar (Cloudflare Pages), com login, onboarding, área admin e superadmin e RLS no banco — código em repo privado | React + TypeScript · Supabase |
 | **[n8n-lead-triage](https://github.com/LowM1nt/n8n-lead-triage)** ([demo](https://lowm1nt.github.io/n8n-lead-triage/)) | Automação n8n de triagem de leads: webhook valida, pontua prioridade (orçamento, urgência, detalhe) e decide a fila, com dedupe por contato e lógica testada fora do n8n | n8n · JavaScript · Docker |
+| **[test-pyramid-lab](https://github.com/LowM1nt/test-pyramid-lab)** ([demo](https://lowm1nt.github.io/test-pyramid-lab/)) | Laboratório da pirâmide de testes: classifica cenários na camada certa (unitário, integração, ponta a ponta) e avalia o equilíbrio da suíte, com lógica pura coberta por 10 testes | JavaScript · Node.js |
 | **[rate-limit-lab-dotnet](https://github.com/LowM1nt/rate-limit-lab-dotnet)** ([demo](https://lowm1nt.github.io/rate-limit-lab-dotnet/)) | Rate limiter token bucket em .NET 8, thread-safe por chave, middleware com 429 + Retry-After e headers X-RateLimit-*, com testes xUnit | C#/.NET 8 · Minimal API |
 | **[rag-pgvector-demo](https://github.com/LowM1nt/rag-pgvector-demo)** ([demo](https://lowm1nt.github.io/rag-pgvector-demo/)) | RAG local com busca vetorial: embeddings + pgvector com índice HNSW servidos por API | Python · FastAPI · PostgreSQL/pgvector |
 | **[focus-timer](https://github.com/LowM1nt/focus-timer)** ([demo](https://lowm1nt.github.io/focus-timer/)) | Pomodoro 25/5/15 com tarefas e estatísticas diárias salvas no navegador, com testes | React + TypeScript · Vite |
@@ -83,7 +84,7 @@ Sou movido por construir coisas que funcionam de verdade: do banco de dados à i
 ## 🌱 Atualmente
 
 - 🔭 Evoluindo o **portal** (segurança anti-XSS, Resend + GitHub OAuth, revisões com desfazer) e o **proximo**, plataforma de agendamento whitelabel já no ar
-- 💡 Construindo um projeto pessoal novo por dia no GitHub — recentes: triagem de leads no n8n, rate limiter em .NET, RAG com pgvector e Focus Timer, todos com demo publicada
+- 💡 Construindo um projeto pessoal novo por dia no GitHub — recentes: laboratório da pirâmide de testes, triagem de leads no n8n, rate limiter em .NET, RAG com pgvector e Focus Timer, todos com demo publicada
 - 🎯 Aprofundando RAG, agentes de IA e desenvolvimento assistido por IA
 
 ---
