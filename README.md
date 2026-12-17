@@ -63,6 +63,7 @@ Sou movido por construir coisas que funcionam de verdade: do banco de dados à i
 |---|---|---|
 | **[portal](https://github.com/LowM1nt/portal)** | Portal self-hosted para times de dev (Releasy) — painel web, API e banco, com Docker e CI; recentes: cabeçalhos de segurança anti-XSS, e-mail via Resend + GitHub OAuth, revisões arquivadas com desfazer e visões de deploys Mês/Lista | React + TypeScript · ASP.NET Core · PostgreSQL · Docker |
 | **[proximo](https://proximo-3gn.pages.dev)** | Plataforma de agendamento whitelabel no ar (Cloudflare Pages), com login, onboarding, área admin e superadmin e RLS no banco — código em repo privado | React + TypeScript · Supabase |
+| **[cache-strategy-lab](https://github.com/LowM1nt/cache-strategy-lab)** ([demo](https://lowm1nt.github.io/cache-strategy-lab/)) | Laboratório de cache: expiração por tempo, remoção do item menos usado recentemente e dado vencido servido com atualização em segundo plano, com chave separada por cliente e lógica coberta por 12 testes | JavaScript · Node.js |
 | **[docker-layer-lab](https://github.com/LowM1nt/docker-layer-lab)** ([demo](https://lowm1nt.github.io/docker-layer-lab/)) | Laboratório de Docker: estima o tamanho da imagem final, mostra o plano de cache por camada e gera Dockerfile multi-stage (Node.js, Python, ASP.NET Core) e docker-compose com healthcheck, com lógica coberta por 11 testes | Docker · JavaScript · Node.js |
 | **[n8n-lead-triage](https://github.com/LowM1nt/n8n-lead-triage)** ([demo](https://lowm1nt.github.io/n8n-lead-triage/)) | Automação n8n de triagem de leads: webhook valida, pontua prioridade (orçamento, urgência, detalhe) e decide a fila, com dedupe por contato e lógica testada fora do n8n | n8n · JavaScript · Docker |
 | **[test-pyramid-lab](https://github.com/LowM1nt/test-pyramid-lab)** ([demo](https://lowm1nt.github.io/test-pyramid-lab/)) | Laboratório da pirâmide de testes: classifica cenários na camada certa (unitário, integração, ponta a ponta) e avalia o equilíbrio da suíte, com lógica pura coberta por 10 testes | JavaScript · Node.js |
@@ -85,7 +86,7 @@ Sou movido por construir coisas que funcionam de verdade: do banco de dados à i
 ## 🌱 Atualmente
 
 - 🔭 Evoluindo o **portal** (segurança anti-XSS, Resend + GitHub OAuth, revisões com desfazer) e o **proximo**, plataforma de agendamento whitelabel já no ar
-- 💡 Construindo um projeto pessoal novo por dia no GitHub — recentes: laboratório de Docker, laboratório da pirâmide de testes, triagem de leads no n8n, rate limiter em .NET, RAG com pgvector e Focus Timer, todos com demo publicada
+- 💡 Construindo um projeto pessoal novo por dia no GitHub — recentes: laboratório de cache, laboratório de Docker, laboratório da pirâmide de testes, triagem de leads no n8n, rate limiter em .NET, RAG com pgvector e Focus Timer, todos com demo publicada
 - 🎯 Aprofundando RAG, agentes de IA e desenvolvimento assistido por IA
 
 ---
