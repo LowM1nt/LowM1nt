@@ -63,6 +63,7 @@ Sou movido por construir coisas que funcionam de verdade: do banco de dados à i
 |---|---|---|
 | **[portal](https://github.com/LowM1nt/portal)** | Portal self-hosted para times de dev (Releasy) — painel web, API e banco, com Docker e CI; recentes: cabeçalhos de segurança anti-XSS, e-mail via Resend + GitHub OAuth, revisões arquivadas com desfazer e visões de deploys Mês/Lista | React + TypeScript · ASP.NET Core · PostgreSQL · Docker |
 | **[proximo](https://proximo-3gn.pages.dev)** | Plataforma de agendamento whitelabel no ar (Cloudflare Pages), com login, onboarding, área admin e superadmin e RLS no banco — código em repo privado | React + TypeScript · Supabase |
+| **[structured-logging-lab](https://github.com/LowM1nt/structured-logging-lab)** ([demo](https://lowm1nt.github.io/structured-logging-lab/)) | Laboratório de logs estruturados: correlação por requisição, redação de dado sensível em qualquer profundidade, filtro por campo e resumo com taxa de erro, com lógica coberta por 15 testes | JavaScript · Node.js |
 | **[message-queue-lab](https://github.com/LowM1nt/message-queue-lab)** ([demo](https://lowm1nt.github.io/message-queue-lab/)) | Laboratório de filas de mensagens: confirmação depois de concluir, tempo de visibilidade, reentrega, deduplicação por chave e fila de mensagens mortas com motivo, com lógica coberta por 12 testes | JavaScript · Node.js |
 | **[cache-strategy-lab](https://github.com/LowM1nt/cache-strategy-lab)** ([demo](https://lowm1nt.github.io/cache-strategy-lab/)) | Laboratório de cache: expiração por tempo, remoção do item menos usado recentemente e dado vencido servido com atualização em segundo plano, com chave separada por cliente e lógica coberta por 12 testes | JavaScript · Node.js |
 | **[docker-layer-lab](https://github.com/LowM1nt/docker-layer-lab)** ([demo](https://lowm1nt.github.io/docker-layer-lab/)) | Laboratório de Docker: estima o tamanho da imagem final, mostra o plano de cache por camada e gera Dockerfile multi-stage (Node.js, Python, ASP.NET Core) e docker-compose com healthcheck, com lógica coberta por 11 testes | Docker · JavaScript · Node.js |
@@ -87,7 +88,7 @@ Sou movido por construir coisas que funcionam de verdade: do banco de dados à i
 ## 🌱 Atualmente
 
 - 🔭 Evoluindo o **portal** (segurança anti-XSS, Resend + GitHub OAuth, revisões com desfazer) e o **proximo**, plataforma de agendamento whitelabel já no ar
-- 💡 Construindo um projeto pessoal novo por dia no GitHub — recentes: laboratório de filas de mensagens, laboratório de cache, laboratório de Docker, laboratório da pirâmide de testes, triagem de leads no n8n, rate limiter em .NET, RAG com pgvector e Focus Timer, todos com demo publicada
+- 💡 Construindo um projeto pessoal novo por dia no GitHub — recentes: laboratório de logs estruturados, laboratório de filas de mensagens, laboratório de cache, laboratório de Docker, laboratório da pirâmide de testes, triagem de leads no n8n, rate limiter em .NET, RAG com pgvector e Focus Timer, todos com demo publicada
 - 🎯 Aprofundando RAG, agentes de IA e desenvolvimento assistido por IA
 
 ---
