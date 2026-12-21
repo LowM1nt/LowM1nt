@@ -63,6 +63,7 @@ Sou movido por construir coisas que funcionam de verdade: do banco de dados à i
 |---|---|---|
 | **[portal](https://github.com/LowM1nt/portal)** | Portal self-hosted para times de dev (Releasy) — painel web, API e banco, com Docker e CI; recentes: cabeçalhos de segurança anti-XSS, e-mail via Resend + GitHub OAuth, revisões arquivadas com desfazer e visões de deploys Mês/Lista | React + TypeScript · ASP.NET Core · PostgreSQL · Docker |
 | **[proximo](https://proximo-3gn.pages.dev)** | Plataforma de agendamento whitelabel no ar (Cloudflare Pages), com login, onboarding, área admin e superadmin e RLS no banco — código em repo privado | React + TypeScript · Supabase |
+| **[api-validation-lab](https://github.com/LowM1nt/api-validation-lab)** ([demo](https://lowm1nt.github.io/api-validation-lab/)) | Laboratório de validação de entrada e contrato de erro de API: todos os erros juntos com caminho e código estável por campo, sem conversão silenciosa de tipo e com resposta no espírito do RFC 9457, com lógica coberta por 14 testes | JavaScript · Node.js |
 | **[jwt-refresh-lab](https://github.com/LowM1nt/jwt-refresh-lab)** ([demo](https://lowm1nt.github.io/jwt-refresh-lab/)) | Laboratório de autenticação com JWT: acesso curto assinado com HMAC-SHA256, renovação com rotação a cada uso e detecção de reuso que revoga a família inteira, com lógica coberta por 14 testes | JavaScript · Node.js |
 | **[structured-logging-lab](https://github.com/LowM1nt/structured-logging-lab)** ([demo](https://lowm1nt.github.io/structured-logging-lab/)) | Laboratório de logs estruturados: correlação por requisição, redação de dado sensível em qualquer profundidade, filtro por campo e resumo com taxa de erro, com lógica coberta por 15 testes | JavaScript · Node.js |
 | **[message-queue-lab](https://github.com/LowM1nt/message-queue-lab)** ([demo](https://lowm1nt.github.io/message-queue-lab/)) | Laboratório de filas de mensagens: confirmação depois de concluir, tempo de visibilidade, reentrega, deduplicação por chave e fila de mensagens mortas com motivo, com lógica coberta por 12 testes | JavaScript · Node.js |
@@ -89,7 +90,7 @@ Sou movido por construir coisas que funcionam de verdade: do banco de dados à i
 ## 🌱 Atualmente
 
 - 🔭 Evoluindo o **portal** (segurança anti-XSS, Resend + GitHub OAuth, revisões com desfazer) e o **proximo**, plataforma de agendamento whitelabel já no ar
-- 💡 Construindo um projeto pessoal novo por dia no GitHub — recentes: laboratório de JWT e renovação de token, laboratório de logs estruturados, laboratório de filas de mensagens, laboratório de cache, laboratório de Docker, laboratório da pirâmide de testes, triagem de leads no n8n, rate limiter em .NET, RAG com pgvector e Focus Timer, todos com demo publicada
+- 💡 Construindo um projeto pessoal novo por dia no GitHub — recentes: laboratório de validação de entrada e contrato de API, laboratório de JWT e renovação de token, laboratório de logs estruturados, laboratório de filas de mensagens, laboratório de cache, laboratório de Docker, laboratório da pirâmide de testes, triagem de leads no n8n, rate limiter em .NET, RAG com pgvector e Focus Timer, todos com demo publicada
 - 🎯 Aprofundando RAG, agentes de IA e desenvolvimento assistido por IA
 
 ---
